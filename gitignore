@@ -1,0 +1,30 @@
+# Credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and build outputs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Notebook checkpoints and local response caches
+.ipynb_checkpoints/
+.cache/
+ticketsense_cache/
+llm_cache.json
+*.log
+
+# Operating-system and editor files
+.DS_Store
+.vscode/
+.idea/
