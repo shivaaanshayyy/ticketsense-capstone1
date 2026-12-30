@@ -1,4 +1,4 @@
-# TicketSense standalone API (Python 3.11+).
+# TicketSense standalone API (Python 3.11+). Still in Development
 fastapi>=0.115,<1
 uvicorn>=0.30,<1
 pydantic>=2.7,<3
