@@ -29,7 +29,7 @@ Costs are estimates using the supplied token prices, not actual billed amounts. 
 **Run the notebook**
 1. Open ReferenceNotebookForProject.ipynb in Google Colab.
 2. Select a CPU runtime; a GPU is not required.
-3. Create your own Groq API key and add it to Colab Secrets under the name GROQ_API_KEY. Enable notebook access. Never paste the key into code or commit it.
+3. Create your own Groq API key and HF_TOKEN and add it to Colab Secrets under the name GROQ_API_KEY and HF_TOKEN respectively. Enable notebook access. Never paste the key into code or commit it.
 4. Run the notebook from top to bottom. The first cells install dependencies, load the dataset and connect to Groq. Google Drive mounting may require authorization when persistent response caching is enabled.
 5. Review the comparison tables, API tests and final success-criteria summary. Live runs need adequate model quota. Cached reruns reduce repeated API calls; results and timing may differ on a fresh run.
 The final notebook demonstrates and tests the API in-process; it does not require a hosted service.
